@@ -1,0 +1,190 @@
+
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #1a001f, #0d0012);
+  color: #eee;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.container {
+  width: 90%;
+  max-width: 900px;
+  background: rgba(20, 0, 30, 0.85);
+  backdrop-filter: blur(8px);
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 0 20px rgba(120, 0, 255, 0.4);
+  margin: 40px 0;
+}
+
+h1 {
+  text-align: center;
+  color: #c9a3ff;
+  font-size: 2rem;
+  margin-bottom: 25px;
+}
+
+h1 span {
+  color: #a86bff;
+}
+
+h2 {
+  text-align: center;
+  margin-top: 50px;
+  color: #caa8ff;
+  font-weight: 500;
+}
+
+/* ===============================
+   FORMULÁRIO
+=================================*/
+.form-add {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background: rgba(255, 255, 255, 0.04);
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid rgba(140, 0, 255, 0.3);
+}
+
+.form-add input[type="text"],
+.form-add input[type="date"],
+.form-add textarea,
+.form-add input[type="file"] {
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  border: 1px solid rgba(140, 0, 255, 0.3);
+  border-radius: 8px;
+  padding: 10px;
+  font-size: 15px;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.form-add input:focus,
+.form-add textarea:focus {
+  border-color: #b366ff;
+  box-shadow: 0 0 6px #b366ff;
+}
+
+.form-add textarea {
+  resize: none;
+  height: 100px;
+}
+
+.form-add label {
+  font-size: 14px;
+  color: #cdb6ff;
+  margin-top: 5px;
+}
+
+.form-add button {
+  background: linear-gradient(90deg, #7d30ff, #b366ff);
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+  font-size: 16px;
+}
+
+.form-add button:hover {
+  transform: scale(1.03);
+  background: linear-gradient(90deg, #8a3fff, #c280ff);
+}
+
+/* ===============================
+   TABELA DE PLANEJAMENTOS
+=================================*/
+table {
+  width: 100%;
+  margin-top: 25px;
+  border-collapse: collapse;
+  font-size: 15px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+th, td {
+  padding: 12px;
+  text-align: left;
+}
+
+th {
+  background: rgba(140, 0, 255, 0.2);
+  color: #d9baff;
+  text-transform: uppercase;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+}
+
+td {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+tr:hover {
+  background: rgba(140, 0, 255, 0.15);
+  transition: 0.2s;
+}
+
+/* ===============================
+   BOTÕES
+=================================*/
+.btn-excluir {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+  color: #ff7b7b;
+  transition: 0.2s;
+}
+
+.btn-excluir:hover {
+  transform: scale(1.1);
+  color: #ff4a4a;
+}
+
+a.voltar {
+  display: inline-block;
+  margin-top: 25px;
+  background: rgba(140, 0, 255, 0.3);
+  padding: 10px 20px;
+  color: #fff;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+a.voltar:hover {
+  background: rgba(160, 60, 255, 0.6);
+  transform: scale(1.03);
+}
+
+/* ===============================
+   RESPONSIVIDADE
+================================= */
+@media (max-width: 700px) {
+  .container {
+    width: 95%;
+    padding: 20px;
+  }
+
+  table, tr, td, th {
+    font-size: 13px;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+  }
+}
